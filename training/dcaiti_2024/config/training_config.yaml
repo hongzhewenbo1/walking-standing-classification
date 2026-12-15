@@ -1,0 +1,70 @@
+# Model architecture
+model:
+  window_size: 100
+  num_classes: 2
+
+# Training settings
+training:
+  batch_size: 32
+  epochs: 50
+  validation_split: 0.2
+
+# Optimizer settings
+optimizer:
+  name: "adam"
+  learning_rate: 0.001
+
+# Hyperparameter search settings
+hyperparameter_search:
+  max_trials: 2
+  executions_per_trial: 1
+  search_epochs: 50
+
+# Number of epochs for training the best model
+best_model_epochs: 100
+
+# Convolutional layers
+conv_layers:
+  - filters: [32, 64, 128]
+    kernel_sizes: [3, 5, 7]
+    activation: "relu"
+
+# Dense layers
+dense_layers:
+  - units: [64, 32]
+    activation: "relu"
+
+# Dropout rates
+dropout_rates: [0.3, 0.4]
+
+# Early stopping
+early_stopping:
+  monitor: "val_loss"
+  patience: 10
+
+# Reduce learning rate on plateau
+reduce_lr:
+  monitor: "val_loss"
+  factor: 0.2
+  patience: 5
+  min_lr: 1e-6
+
+# Model checkpoint
+model_checkpoint:
+  monitor: "val_loss"
+  save_best_only: true
+
+# Paths
+paths:
+  train_data: "dcaiti_2024/data/formatted/X_train.npy"
+  train_labels: "dcaiti_2024/data/formatted/y_train.npy"
+  val_data: "dcaiti_2024/data/formatted/X_val.npy"
+  val_labels: "dcaiti_2024/data/formatted/y_val.npy"
+  test_data: "dcaiti_2024/data/formatted/X_test.npy"
+  test_labels: "dcaiti_2024/data/formatted/y_test.npy"
+  model_save_path: "dcaiti_2024/models/{model_name}"
+  tflite_model_path: "dcaiti_2024/models/{model_name}.tflite"
+  keras_model_path: "dcaiti_2024/models/{model_name}"
+
+# Model name
+model_name: "cnn"

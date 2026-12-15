@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+!dcaiti_2024/models/cnn_3_outputs.keras
+!dcaiti_2024/models/cnn_binary.keras
+!dcaiti_2024/models/cnn_3_outputs.tflite
+!dcaiti_2024/models/cnn_binary.tflite
+.aider*

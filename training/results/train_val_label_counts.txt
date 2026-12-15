@@ -1,0 +1,8 @@
+Train Set Label Counts:
+Label 0: 14868 windows
+Label 1: 14868 windows
+
+Validation Set Label Counts:
+Label 0: 2774 windows
+Label 1: 2774 windows
+

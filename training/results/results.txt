@@ -1,0 +1,21 @@
+Best Hyperparameters:
+conv_1_filter: 64
+conv_1_kernel: 5
+dropout_1: 0.2
+num_layers: 1
+conv_2_filter: 64
+conv_2_kernel: 9
+dropout_2: 0.1
+dense_units: 160
+dropout_dense: 0.0
+learning_rate: 0.0001017828863875319
+conv_3_filter: 32
+conv_3_kernel: 9
+dropout_3: 0.1
+conv_4_filter: 64
+conv_4_kernel: 7
+dropout_4: 0.1
+
+Evaluation Results:
+Validation Loss: 0.2348998337984085
+Validation Accuracy: 0.9599855542182922

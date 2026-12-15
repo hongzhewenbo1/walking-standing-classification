@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+.gradle/
+build/
+local.properties
+*.apk
+server/www/videos/
+server/inputvideo/
+*.mp4
+*.avi
+*.log
+__pycache__/
+*.pyc
+training/dcaiti_2024/data/

@@ -1,0 +1,12 @@
+Data Formatting Summary
+=======================
+
+Training Data (X_train) Shape: (29736, 100, 3)
+Validation Data (X_val) Shape: (5548, 100, 3)
+Testing Data (X_test) Shape: (12628, 100, 3)
+
+Original Measurement Time (minutes):
+  Training: 5.95
+  Validation: 1.50
+  Testing: 2.43
+
